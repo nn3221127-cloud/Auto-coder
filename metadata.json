@@ -1,0 +1,6 @@
+{
+  "name": "ForgeCode",
+  "description": "Autonomous AI software engineering platform with multi-file codebase intelligence, sandboxed execution, automated testing, deep research, persistent memory, and real-time voice & translation.",
+  "requestFramePermissions": ["microphone", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
